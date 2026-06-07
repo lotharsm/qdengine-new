@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Command line interface &mdash; ScummVM Documentation  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/custom.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/tabs.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/panels-bootstrap.5fd3999ee7762ccc51105388f4a9d115.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/panels-main.c949a650a448cc0ae9fd3441c0e17fb0.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/panels-variables.06eb56fa6e07937060861dad626602ad.css" type="text/css" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" type="text/css" />
+    <link rel="shortcut icon" href="../_static/scummvm.ico"/>
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/version.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Configuration file" href="configuration_file.html" />
+    <link rel="prev" title="Accessibility" href="../settings/accessibility.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html">
+            <img src="../_static/logo.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">The basics</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/install_computer.html">Installing ScummVM</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/the_launcher.html">Understanding the interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/game_files.html">Handling game files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/mac_game_files.html">Handling Macintosh game files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/add_play_games.html">Adding and playing a game</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/save_load_games.html">Saving and loading a game</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/keyboard_shortcuts.html">Keyboard shortcuts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/how_to_settings.html">Changing settings</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/connect_cloud.html">Connecting a cloud service</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/LAN.html">Using the local web server</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/taskbar_integration.html">Taskbar integration</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Platform guides</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/amigaos_4.html">AmigaOS 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/android.html">Android</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/atari.html">Atari/FreeMiNT</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/ios.html">iOS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/morphos.html">MorphOS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/nintendo_3ds.html">Nintendo 3DS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/nintendo_ds.html">Nintendo DS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/nintendo_switch.html">Nintendo Switch</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/playstation_3.html">PlayStation 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/playstation_portable.html">PlayStation Portable</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/playstation_vita.html">PlayStation Vita</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/risc_os.html">RISC OS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/sega_dreamcast.html">Sega Dreamcast</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">The settings</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../settings/game.html">Game</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/engine.html">Engine</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/backend.html">Backend</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/graphics.html">Graphics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/control.html">Control</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/keymaps.html">Keymaps</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/audio.html">Audio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/paths.html">Paths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/misc.html">Miscellaneous</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/cloud.html">Cloud</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/lan.html">LAN</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/accessibility.html">Accessibility</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Advanced topics</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Command line interface</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#usage">Usage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#options">Options</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="configuration_file.html">Configuration file</a></li>
+<li class="toctree-l1"><a class="reference internal" href="understand_audio.html">Understanding the audio settings</a></li>
+<li class="toctree-l1"><a class="reference internal" href="understand_graphics.html">Understanding the graphics settings</a></li>
+<li class="toctree-l1"><a class="reference internal" href="understand_search_box.html">Understanding the search box</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Help</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../help/report_bugs.html">Report a bug</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/contact.html">Contact us</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/faq.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/credits.html">Credits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/release.html">Release notes</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">ScummVM Documentation</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+      <li>Command line interface</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/advanced_topics/command_line.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="command-line-interface">
+<h1>Command line interface<a class="headerlink" href="#command-line-interface" title="Permalink to this headline"></a></h1>
+<p>Launching ScummVM from the command line lets you pass a number of options, some of which override the applicable global or game-specific settings. It also lets you launch straight into a game without going to the Launcher first.</p>
+<p>Some options, such as <code class="docutils literal notranslate"><span class="pre">--help</span></code> or <code class="docutils literal notranslate"><span class="pre">--list-audio-devices</span></code>, allow you to view information about ScummVM directly on the command line without starting the Launcher or starting a game.</p>
+<section id="usage">
+<h2>Usage<a class="headerlink" href="#usage" title="Permalink to this headline"></a></h2>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">scummvm</span> <span class="p">[</span><span class="n">option</span><span class="p">]</span> <span class="p">[</span><span class="n">game</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>To launch ScummVM, enter the path to ScummVM. Optionally, follow this with any of the options documented below, and/or the path to the game you wish to start. If a game has already been added to the games list in the Launcher, you can pass the game id instead of the path to the game.</p>
+<div class="tabbed-set docutils">
+<input checked="checked" id="43a8aa34-64d1-444a-8098-8d39d96fbb9e" name="6d981d8d-70f7-46b8-a6db-d6bd26a9253e" type="radio">
+</input><label class="tabbed-label" for="43a8aa34-64d1-444a-8098-8d39d96fbb9e">
+Windows</label><div class="tabbed-content docutils">
+<div class="sphinx-bs container pb-4 docutils">
+<div class="row docutils">
+<div class="d-flex col-lg-12 docutils">
+<div class="card w-100 shadow docutils">
+<div class="card-header docutils">
+<p class="card-text">The following examples assume that the path to ScummVM is <code class="docutils literal notranslate"><span class="pre">C:\Program</span> <span class="pre">Files\ScummVM\scummvm.exe</span></code>.</p>
+</div>
+<div class="card-body docutils">
+<p class="card-text">To run Monkey Island, fullscreen (<code class="docutils literal notranslate"><span class="pre">-f</span></code>):</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">C</span><span class="p">:</span>\<span class="n">Program</span> <span class="n">Files</span>\<span class="n">ScummVM</span>\<span class="n">scummvm</span><span class="o">.</span><span class="n">exe</span> <span class="o">-</span><span class="n">f</span> <span class="n">monkey</span>
+</pre></div>
+</div>
+<p class="card-text">To run Full Throttle, fullscreen (<code class="docutils literal notranslate"><span class="pre">-f</span></code>) and with subtitles enabled (<code class="docutils literal notranslate"><span class="pre">-n</span></code>), specifying the path to the game on a CD (<code class="docutils literal notranslate"><span class="pre">-p</span></code>):</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>C:\Program Files\ScummVM\scummvm.exe -f -n -pD:``resource``ft
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<input id="be9b6e8e-0422-4c94-91e9-bfc5d633ca7a" name="6d981d8d-70f7-46b8-a6db-d6bd26a9253e" type="radio">
+</input><label class="tabbed-label" for="be9b6e8e-0422-4c94-91e9-bfc5d633ca7a">
+macOS</label><div class="tabbed-content docutils">
+<div class="sphinx-bs container pb-4 docutils">
+<div class="row docutils">
+<div class="d-flex col-lg-12 docutils">
+<div class="card w-100 shadow docutils">
+<div class="card-header docutils">
+<p class="card-text">The following examples assume the path to the ScummVM app is <code class="docutils literal notranslate"><span class="pre">Applications/ScummVM.app</span></code>.</p>
+<p class="card-text">If you are unsure of the path to the app, drag the ScummVM app icon into the Terminal window. This prints the path to the ScummVM app.</p>
+<p class="card-text">To run ScummVM from the command line, add <code class="docutils literal notranslate"><span class="pre">/Contents/MacOS/scummvm</span></code> to that path.</p>
+</div>
+<div class="card-body docutils">
+<p class="card-text">To run Monkey Island, fullscreen (<code class="docutils literal notranslate"><span class="pre">-f</span></code>):</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="o">/</span><span class="n">Applications</span><span class="o">/</span><span class="n">ScummVM</span><span class="o">.</span><span class="n">app</span><span class="o">/</span><span class="n">Contents</span><span class="o">/</span><span class="n">MacOS</span><span class="o">/</span><span class="n">scummvm</span> <span class="o">-</span><span class="n">f</span> <span class="n">monkey</span>
+</pre></div>
+</div>
+<p class="card-text">To run Full Throttle, fullscreen (<code class="docutils literal notranslate"><span class="pre">-f</span></code>) and with subtitles enabled (<code class="docutils literal notranslate"><span class="pre">-n</span></code>), specifying the path to the game on a CD (<code class="docutils literal notranslate"><span class="pre">-p</span></code>):</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="o">/</span><span class="n">Applications</span><span class="o">/</span><span class="n">ScummVM</span><span class="o">.</span><span class="n">app</span><span class="o">/</span><span class="n">Contents</span><span class="o">/</span><span class="n">MacOS</span><span class="o">/</span><span class="n">scummvm</span> <span class="o">-</span><span class="n">f</span> <span class="o">-</span><span class="n">n</span> <span class="o">-</span><span class="n">p</span><span class="o">/</span><span class="n">cdrom</span><span class="o">/</span><span class="n">resource</span><span class="o">/</span><span class="n">ft</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<input id="66892e1b-da0f-4b45-9d1e-acf874196cfb" name="6d981d8d-70f7-46b8-a6db-d6bd26a9253e" type="radio">
+</input><label class="tabbed-label" for="66892e1b-da0f-4b45-9d1e-acf874196cfb">
+Linux</label><div class="tabbed-content docutils">
+<div class="sphinx-bs container pb-4 docutils">
+<div class="row docutils">
+<div class="d-flex col-lg-12 docutils">
+<div class="card w-100 shadow docutils">
+<div class="card-header docutils">
+<p class="card-text">The following examples assume the path to ScummVM is <code class="docutils literal notranslate"><span class="pre">/usr/games/scummvm</span></code>.</p>
+</div>
+<div class="card-body docutils">
+<p class="card-text">To run Monkey Island, fullscreen (<code class="docutils literal notranslate"><span class="pre">-f</span></code>):</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="o">/</span><span class="n">usr</span><span class="o">/</span><span class="n">games</span><span class="o">/</span><span class="n">scummvm</span> <span class="o">-</span><span class="n">f</span> <span class="n">monkey</span>
+</pre></div>
+</div>
+<p class="card-text">To run Full Throttle, fullscreen (<code class="docutils literal notranslate"><span class="pre">-f</span></code>) and with subtitles enabled (<code class="docutils literal notranslate"><span class="pre">-n</span></code>), specifying the path to the game on a CD (<code class="docutils literal notranslate"><span class="pre">-p</span></code>):</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="o">/</span><span class="n">usr</span><span class="o">/</span><span class="n">games</span><span class="o">/</span><span class="n">scummvm</span> <span class="o">-</span><span class="n">f</span> <span class="o">-</span><span class="n">n</span> <span class="o">-</span><span class="n">p</span><span class="o">/</span><span class="n">cdrom</span><span class="o">/</span><span class="n">resource</span><span class="o">/</span><span class="n">ft</span>
+</pre></div>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p class="card-text">If ScummVM is on PATH, there is no need to enter the full path to ScummVM. Similarly, if a game is already added to the Launcher, there is no need to specify the path to the game.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="options">
+<h2>Options<a class="headerlink" href="#options" title="Permalink to this headline"></a></h2>
+<p>The meaning of most options can be inverted by prefixing them with <code class="docutils literal notranslate"><span class="pre">no-</span></code>. For example, <code class="docutils literal notranslate"><span class="pre">--no-aspect-ratio</span></code> will turn aspect ratio correction off. This does not apply to short options.</p>
+<p>Option parameters are shown below in capitals, and need to be replaced with real values.</p>
+<p>Short options are listed where they are available.</p>
+<table class="command docutils align-default">
+<colgroup>
+<col style="width: 35%" />
+<col style="width: 15%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Option</p></th>
+<th class="head"><p>Short</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--add</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-a</span></code></p></td>
+<td><p>Adds all games from current or specified directory.</p>
+<p>If <code class="docutils literal notranslate"><span class="pre">--game=NAME</span></code> is passed, only the game with id NAME is added. See also <code class="docutils literal notranslate"><span class="pre">--detect</span></code>. Use <code class="docutils literal notranslate"><span class="pre">--path=PATH</span></code> before <code class="docutils literal notranslate"><span class="pre">-a</span></code> or <code class="docutils literal notranslate"><span class="pre">--add</span></code> to specify a directory.</p>
+</td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--alt-intro</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/engine.html#altintro"><span class="std std-ref">Uses alternative intro for CD versions</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--aspect-ratio</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/graphics.html#ratio"><span class="std std-ref">Enables aspect ratio correction</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--auto-detect</span></code></p></td>
+<td></td>
+<td><p>Displays a list of games from the current or specified directory and starts the first game. Use <code class="docutils literal notranslate"><span class="pre">--path=PATH</span></code> before <code class="docutils literal notranslate"><span class="pre">--auto-detect</span></code> to specify a directory.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--boot-param=NUM</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-b</span></code></p></td>
+<td><p>Pass number to the boot script (<a class="reference external" href="https://wiki.scummvm.org/index.php/Boot_Params">boot param</a>).</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--cdrom=DRIVE</span></code></p></td>
+<td></td>
+<td><p>Sets the CD drive to play CD audio from. This can be a drive, path, or numeric index (default: 0)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--config=FILE</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-c</span></code></p></td>
+<td><p>Uses alternate configuration file</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--console</span></code></p></td>
+<td></td>
+<td><p>Enables the console window (default: enabled). Win32 and Symbian32 only.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--copy-protection</span></code></p></td>
+<td></td>
+<td><p>Enables copy protection</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--debug-channels-only</span></code></p></td>
+<td></td>
+<td><p>Shows only the specified debug channels</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--debugflags=FLAGS</span></code></p></td>
+<td></td>
+<td><p>Enables engine specific debug flags</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--debuglevel=NUM</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-d</span></code></p></td>
+<td><p>Sets debug verbosity level</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--demo-mode</span></code></p></td>
+<td></td>
+<td><p>Starts demo mode of Maniac Mansion or The 7th Guest</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--detect</span></code></p></td>
+<td></td>
+<td><p>Displays a list of games with their game id from the current or specified directory. This does not add the game to the games list. Use <code class="docutils literal notranslate"><span class="pre">--path=PATH</span></code> before <code class="docutils literal notranslate"><span class="pre">--detect</span></code> to specify a directory.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--dimuse-tempo=NUM</span></code></p></td>
+<td></td>
+<td><p>Sets internal Digital iMuse tempo (10 - 100) per second (default: 10)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--engine-speed=NUM</span></code></p></td>
+<td></td>
+<td><p>Sets frames per second limit (0 - 100) for Grim Fandango or Escape from Monkey Island (default: 60).</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--dump-scripts</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-u</span></code></p></td>
+<td><p>Enables script dumping if a directory called ‘dumps’ exists in the current directory</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--enable-gs</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/audio.html#gs"><span class="std std-ref">Enables Roland GS mode for MIDI playback</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--extrapath=PATH</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/paths.html#extra"><span class="std std-ref">Extra path to additional game data</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--iconspath=PATH</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../use_scummvm/taskbar_integration.html#iconspath"><span class="std std-ref">Path to additional icons for the launcher grid view</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--filtering</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/graphics.html#filtering"><span class="std std-ref">Forces filtered graphics mode</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--fullscreen</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-f</span></code></p></td>
+<td><p><a class="reference internal" href="../settings/graphics.html#fullscreen"><span class="std std-ref">Forces full-screen mode</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--game=NAME</span></code></p></td>
+<td></td>
+<td><p>In combination with <code class="docutils literal notranslate"><span class="pre">--add</span></code> or <code class="docutils literal notranslate"><span class="pre">--detect</span></code> only adds or attempts to detect the game with id NAME.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--gfx-mode</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-g</span></code></p></td>
+<td><p><a class="reference internal" href="../settings/graphics.html#gfxmode"><span class="std std-ref">Selects graphics mode</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--gui-theme=THEME</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/misc.html#theme"><span class="std std-ref">Selects GUI theme</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--help</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-h</span></code></p></td>
+<td><p>Displays a brief help text and exit</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--joystick=NUM</span></code></p></td>
+<td></td>
+<td><p>Enables joystick input (default: 0 = first joystick)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--language</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-q</span></code></p></td>
+<td><p><a class="reference internal" href="../settings/game.html#lang"><span class="std std-ref">Selects language</span></a> (en, de, fr, it, pt, es, jp, zh, kr, se, gb, hb, ru, cz)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--list-audio-devices</span></code></p></td>
+<td></td>
+<td><p>Lists all available audio devices</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--list-saves</span> <span class="pre">--game=TARGET</span></code></p></td>
+<td></td>
+<td><p>Displays a list of saved games for the game (TARGET) specified</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--list-targets</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-t</span></code></p></td>
+<td><p>Displays list of configured targets and exits</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--list-themes</span></code></p></td>
+<td></td>
+<td><p>Displays list of all usable GUI themes</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--logfile=PATH</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-l</span></code></p></td>
+<td><p>Uses alternate path for log file (SDL backend only).</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--midi-gain=NUM</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/audio.html#gain"><span class="std std-ref">Sets the gain for MIDI playback</span></a>. 0-1000 (default: 100). Only supported by some MIDI drivers</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--multi-midi</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/audio.html#multi"><span class="std std-ref">Enables combination AdLib and native MIDI</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--music-driver=MODE</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-e</span></code></p></td>
+<td><p><a class="reference internal" href="../settings/audio.html#device"><span class="std std-ref">Selects preferred music device</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--music-volume=NUM</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-m</span></code></p></td>
+<td><p><a class="reference internal" href="../settings/audio.html#music"><span class="std std-ref">Sets the music volume</span></a>, 0-255 (default: 192)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--native-mt32</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/audio.html#mt32"><span class="std std-ref">True Roland MT-32 (disables GM emulation)</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--no-filtering</span></code></p></td>
+<td></td>
+<td><p>Forces unfiltered graphics mode</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--no-fullscreen</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-F</span></code></p></td>
+<td><p>Forces windowed mode</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--opl-driver=DRIVER</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/audio.html#opl"><span class="std std-ref">Selects AdLib (OPL) emulator</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--output-rate=RATE</span></code></p></td>
+<td></td>
+<td><p>Selects output sample rate in Hz</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--path=PATH</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-p</span></code></p></td>
+<td><p>Sets path to where the game is installed</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--platform=STRING</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/game.html#platform"><span class="std std-ref">Specifes platform of game</span></a>. Allowed values: 2gs, 3do, acorn, amiga, atari, c64, fmtowns, nes, mac, pc pc98, pce, segacd, wii, windows.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--recursive</span></code></p></td>
+<td></td>
+<td><p>In combination with <code class="docutils literal notranslate"><span class="pre">--add</span> <span class="pre">or</span> <span class="pre">``--detect</span></code> recurses down all subdirectories</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--render-mode=MODE</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/graphics.html#render"><span class="std std-ref">Enables additional render modes</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--save-slot=NUM</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-x</span></code></p></td>
+<td><p>Specifies the saved game slot to load (default: autosave)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--savepath=PATH</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/paths.html#savepath"><span class="std std-ref">Specifies path to where saved games are stored</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--screenshotpath=PATH</span></code></p></td>
+<td></td>
+<td><p>Specify path where screenshot files are created (SDL backend only)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--sfx-volume=NUM</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-s</span></code></p></td>
+<td><p><a class="reference internal" href="../settings/audio.html#sfx"><span class="std std-ref">Sets the sfx volume</span></a>, 0-255 (default: 192)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--soundfont=FILE</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/audio.html#soundfont"><span class="std std-ref">Selects the SoundFont for MIDI playback.</span></a>. Only supported by some MIDI drivers.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--speech-volume=NUM</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-r</span></code></p></td>
+<td><p><a class="reference internal" href="../settings/audio.html#speechvol"><span class="std std-ref">Sets the speech volume</span></a>, 0-255 (default: 192)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--subtitles</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-n</span></code></p></td>
+<td><p><a class="reference internal" href="../settings/audio.html#speechmute"><span class="std std-ref">Enables subtitles</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--talkspeed=NUM</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/audio.html#talkspeed"><span class="std std-ref">Sets talk speed for games</span></a> (default: 60)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--tempo=NUM</span></code></p></td>
+<td></td>
+<td><p>Sets music tempo (in percent, 50-200) for SCUMM games (default: 100)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--themepath=PATH</span></code></p></td>
+<td></td>
+<td><p><a class="reference internal" href="../settings/paths.html#themepath"><span class="std std-ref">Specifies path to where GUI themes are stored</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--version</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">-v</span></code></p></td>
+<td><p>Displays ScummVM version information and exits</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--md5</span></code></p></td>
+<td></td>
+<td><p>Shows MD5 hash of the file given by <code class="docutils literal notranslate"><span class="pre">--md5-path=PATH</span></code>. If <code class="docutils literal notranslate"><span class="pre">--md5-length=NUM</span></code> is passed then it shows the MD5 hash of the first or last <code class="docutils literal notranslate"><span class="pre">NUM</span></code> bytes of the file given by <code class="docutils literal notranslate"><span class="pre">PATH</span></code>. If <code class="docutils literal notranslate"><span class="pre">--md5-engine=ENGINE_ID</span></code> option is passed then it auto-calculates the required bytes and its hash, overriding <code class="docutils literal notranslate"><span class="pre">--md5-length</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--md5mac</span></code></p></td>
+<td></td>
+<td><p>Shows MD5 hash for both the resource fork and data fork of the file given by <code class="docutils literal notranslate"><span class="pre">--md5-path=PATH</span></code>. If <code class="docutils literal notranslate"><span class="pre">--md5-length=NUM</span></code> is passed then it shows the MD5 hash of the first or last <code class="docutils literal notranslate"><span class="pre">NUM</span></code> bytes of each fork.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--md5-path=PATH</span></code></p></td>
+<td></td>
+<td><p>Used with <code class="docutils literal notranslate"><span class="pre">--md5</span></code> or <code class="docutils literal notranslate"><span class="pre">`--md5mac</span></code> to specify path of file to calculate MD5 hash of (default: ./scummvm)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">--md5-length=NUM</span></code></p></td>
+<td></td>
+<td><p>Used with <code class="docutils literal notranslate"><span class="pre">--md5</span></code> or <code class="docutils literal notranslate"><span class="pre">`--md5mac</span></code> to specify the number of bytes to be hashed. If <code class="docutils literal notranslate"><span class="pre">NUM</span></code> is 0, MD5 hash of the whole file is calculated. Of <code class="docutils literal notranslate"><span class="pre">NUM</span></code> is negative, the MD5 hash is calculated from the tail. Is overriden if passed with <code class="docutils literal notranslate"><span class="pre">--md5-engine</span></code> option. (default: 0)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">--md5-engine=ENGINE_ID</span></code></p></td>
+<td></td>
+<td><p>Used with <code class="docutils literal notranslate"><span class="pre">--md5</span></code> to specify engine of game for which hash is to be calculated. Overrides <code class="docutils literal notranslate"><span class="pre">--md5-length</span></code> if passed with it</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../settings/accessibility.html" class="btn btn-neutral float-left" title="Accessibility" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="configuration_file.html" class="btn btn-neutral float-right" title="Configuration file" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2020-2022, CadiH.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Understanding the audio settings &mdash; ScummVM Documentation  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/custom.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/tabs.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/panels-bootstrap.5fd3999ee7762ccc51105388f4a9d115.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/panels-main.c949a650a448cc0ae9fd3441c0e17fb0.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/panels-variables.06eb56fa6e07937060861dad626602ad.css" type="text/css" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" type="text/css" />
+    <link rel="shortcut icon" href="../_static/scummvm.ico"/>
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/version.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Understanding the graphics settings" href="understand_graphics.html" />
+    <link rel="prev" title="Configuration file" href="configuration_file.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html">
+            <img src="../_static/logo.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">The basics</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/install_computer.html">Installing ScummVM</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/the_launcher.html">Understanding the interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/game_files.html">Handling game files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/mac_game_files.html">Handling Macintosh game files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/add_play_games.html">Adding and playing a game</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/save_load_games.html">Saving and loading a game</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/keyboard_shortcuts.html">Keyboard shortcuts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/how_to_settings.html">Changing settings</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/connect_cloud.html">Connecting a cloud service</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/LAN.html">Using the local web server</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_scummvm/taskbar_integration.html">Taskbar integration</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Platform guides</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/amigaos_4.html">AmigaOS 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/android.html">Android</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/atari.html">Atari/FreeMiNT</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/ios.html">iOS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/morphos.html">MorphOS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/nintendo_3ds.html">Nintendo 3DS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/nintendo_ds.html">Nintendo DS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/nintendo_switch.html">Nintendo Switch</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/playstation_3.html">PlayStation 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/playstation_portable.html">PlayStation Portable</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/playstation_vita.html">PlayStation Vita</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/risc_os.html">RISC OS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/sega_dreamcast.html">Sega Dreamcast</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">The settings</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../settings/game.html">Game</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/engine.html">Engine</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/backend.html">Backend</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/graphics.html">Graphics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/control.html">Control</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/keymaps.html">Keymaps</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/audio.html">Audio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/paths.html">Paths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/misc.html">Miscellaneous</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/cloud.html">Cloud</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/lan.html">LAN</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../settings/accessibility.html">Accessibility</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Advanced topics</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="command_line.html">Command line interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="configuration_file.html">Configuration file</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Understanding the audio settings</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#how-do-the-audio-settings-work-together">How do the audio settings work together?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#the-evolution-of-pc-audio">The evolution of PC audio</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#what-is-midi">What is MIDI?</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#what-is-general-midi">What is General MIDI?</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#general-midi-device-emulation-fluidsynth">General MIDI device emulation (FluidSynth)</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#what-is-mt-32">What is MT-32?</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#mt-32-device-emulation">MT-32 device emulation</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#built-in-midi-support">Built-in MIDI support</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#macos-mac-osx">macOS/Mac OSX</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#windows">Windows</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#linux">Linux</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#what-is-adlib">What is AdLib?</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#mixed-adlib-midi-mode">Mixed AdLib/MIDI mode</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#digital-sound-effects">Digital Sound effects</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#sample-output-rate">Sample output rate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#audio-buffer-size">Audio buffer size</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="understand_graphics.html">Understanding the graphics settings</a></li>
+<li class="toctree-l1"><a class="reference internal" href="understand_search_box.html">Understanding the search box</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Help</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../help/report_bugs.html">Report a bug</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/contact.html">Contact us</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/faq.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/credits.html">Credits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../help/release.html">Release notes</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">ScummVM Documentation</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+      <li>Understanding the audio settings</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/advanced_topics/understand_audio.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="understanding-the-audio-settings">
+<h1>Understanding the audio settings<a class="headerlink" href="#understanding-the-audio-settings" title="Permalink to this headline"></a></h1>
+<p>This guide expands on the information contained on the <a class="reference internal" href="../settings/audio.html"><span class="doc">audio settings</span></a> page.</p>
+<section id="how-do-the-audio-settings-work-together">
+<h2>How do the audio settings work together?<a class="headerlink" href="#how-do-the-audio-settings-work-together" title="Permalink to this headline"></a></h2>
+<p>The <strong>Preferred device</strong> in the global settings Audio tab, or the <strong>Music device</strong> in the game-specific settings Audio tab, specifies the device that ScummVM uses to output audio. This device can be an emulated sound device or a software synthesizer, or an actual hardware device such as a soundcard or a hardware MIDI synthesizer. When set to <strong>&lt;default&gt;</strong>, ScummVM will automatically choose the most appropriate option for the played game.</p>
+<p>If <strong>Preferred device</strong> or <strong>Music device</strong> is set to <strong>&lt;default&gt;</strong> and ScummVM chooses either an MT-32 or General MIDI device automatically, the settings on the MT-32 or MIDI tabs also apply, and the devices selected on these tabs are the ones that will be used. If <strong>Preferred device</strong> or <strong>Music device</strong> is set to either an MT-32 device or a GM device, ScummVM will use that device and ignore the devices chosen on the MT-32 and MIDI tabs.</p>
+<p>Not all settings are applicable to all games. For example, changing the General MIDI settings will not have any effect on a game that only has CD audio.</p>
+</section>
+<section id="the-evolution-of-pc-audio">
+<h2>The evolution of PC audio<a class="headerlink" href="#the-evolution-of-pc-audio" title="Permalink to this headline"></a></h2>
+<p>For a look at the evolution of PC audio, see <a class="reference external" href="https://www.youtube.com/watch?v=a324ykKV-7Y">this video on YouTube</a>, or <a class="reference external" href="http://www.oldskool.org/sound/pc">this excellent post</a>.</p>
+<p>Many of these old-school audio devices can be emulated by ScummVM:</p>
+<ul>
+<li><p>PC Speaker: emulates the built-in PC speaker. This is mostly supported by older games, and was the only option before sound cards became widely used.</p>
+<blockquote>
+<div><p><em>pcspk</em></p>
+</div></blockquote>
+</li>
+<li><p>IBM PCjr: emulates the sound of the 1984 IBM PCjr computer, which, enhanced with a Texas Instruments chip, provided three-voice sound and a white noise generator.</p>
+<blockquote>
+<div><p><em>pcjr</em></p>
+</div></blockquote>
+</li>
+<li><p>Creative Music System <a class="reference external" href="https://en.wikipedia.org/wiki/Sound_Blaster#Creative_Music_System">(C/MS)</a>: emulates the first sound card developed by Creative Technology (later Creative Labs), the precursor to the SoundBlaster line of sound cards. The C/MS provided 12 channels of square-wave stereo sound.</p>
+<blockquote>
+<div><p><em>cms</em></p>
+</div></blockquote>
+</li>
+<li><p>C64 Audio: emulates the sound chip <a class="reference external" href="https://theconversation.com/the-sound-of-sid-35-years-of-chiptunes-influence-on-electronic-music-74935">(Sound Interface Device)</a> in the Commodore 64 computer. The SID was a three-voice synthesizer module, with a fourth voice for sampled drums or speech.</p>
+<blockquote>
+<div><p><em>C64</em></p>
+</div></blockquote>
+</li>
+<li><p>Amiga Audio: emulates the Amiga audio chip, <a class="reference external" href="https://en.wikipedia.org/wiki/Original_Chip_Set#Audio">Paula</a>, which had four 8-bit PCM sound channels.</p>
+<blockquote>
+<div><p><em>CAMD</em></p>
+</div></blockquote>
+</li>
+<li><p>FM-Towns Audio: emulates the audio of the <a class="reference external" href="https://en.wikipedia.org/wiki/FM_Towns#Sound">FM Towns PC</a>. Games on FM Towns computers often used audio CD standard tracks. The soundchips were capable of eight PCM voices and six FM channels.</p>
+<blockquote>
+<div><p><em>towns</em></p>
+</div></blockquote>
+</li>
+<li><p>PC-98 Audio: emulates the audio of the NEC PC-9801-26 and PC-9801-86 sound cards.</p>
+<blockquote>
+<div><p><em>pc98</em></p>
+</div></blockquote>
+</li>
+<li><p>SegaCD Audio: emulates the audio of the Sega CD add-on for the Sega Genesis/32x.</p>
+<blockquote>
+<div><p><em>segacd</em></p>
+</div></blockquote>
+</li>
+</ul>
+<p>To find out which emulation is compatible with the game you’re playing, have a look at the manual that comes with the game.</p>
+</section>
+<section id="what-is-midi">
+<h2>What is MIDI?<a class="headerlink" href="#what-is-midi" title="Permalink to this headline"></a></h2>
+<p>MIDI is a communications protocol for musical information; it can be likened to digital sheet music. By itself, MIDI is not sound. Hardware or software synthesizers create (synthesize) audio by interpreting the information given to them by the MIDI protocol.</p>
+<p>While some older soundcards (and a few modern ones) have their own hardware-based synthesizers, this is relatively rare. Generally, soundcard drivers work with software synthesizers to interpret MIDI and output audio.</p>
+<p>Some games only contain MIDI audio data. In the past this prevented audio for these games from working on platforms that did not support MIDI, or with soundcards that did not provide MIDI drivers. ScummVM can now convert MIDI data to sampled audio using MIDI device emulators.</p>
+<section id="what-is-general-midi">
+<h3>What is General MIDI?<a class="headerlink" href="#what-is-general-midi" title="Permalink to this headline"></a></h3>
+<p>General MIDI is a MIDI standard which is implemented by a large number of devices. While using MIDI as its protocol, it also specifies an instrument map and some other information that devices must implement.</p>
+<section id="general-midi-device-emulation-fluidsynth">
+<span id="fs"></span><h4>General MIDI device emulation (FluidSynth)<a class="headerlink" href="#general-midi-device-emulation-fluidsynth" title="Permalink to this headline"></a></h4>
+<p>If the ScummVM you’re using has libfluidsynth support it will be able to play MIDI music by using the FluidSynth emulator if set as the <strong>Preferred device</strong> or <strong>Music device</strong>, or if specified in the MIDI tab when <strong>Preferred device</strong> or <strong>Music device</strong> is set to <strong>&lt;default&gt;</strong> and ScummVM chooses General MIDI output automatically.</p>
+<p>You will have to specify a SoundFont in the MIDI tab for ScummVM to use FluidSynth. MIDI is like digital sheet music; it needs a library of sound samples known as a SoundFont to draw from to synthesize music. See the <a class="reference external" href="https://forums.scummvm.org/viewtopic.php?t=14541">ScummVM forum</a> for an example of a great SoundFont.</p>
+<p>The default output volume from FluidSynth can be fairly low, so ScummVM automatically sets the gain to get a stronger signal. Use the <a class="reference internal" href="../settings/audio.html#gain"><span class="std std-ref">MIDI gain</span></a> setting to further adjust this.</p>
+<p>The processor requirements for FluidSynth are quite high; a fast CPU is recommended.</p>
+</section>
+</section>
+<section id="what-is-mt-32">
+<h3>What is MT-32?<a class="headerlink" href="#what-is-mt-32" title="Permalink to this headline"></a></h3>
+<p>The MT-32 is a <a class="reference external" href="https://en.wikipedia.org/wiki/Roland_MT-32">Roland sound module</a>, although the term also commonly refers to a range of devices that are fully compatible with the MT-32. MT-32 devices also use MIDI as the communications protocol.</p>
+<section id="mt-32-device-emulation">
+<span id="mt-32"></span><h4>MT-32 device emulation<a class="headerlink" href="#mt-32-device-emulation" title="Permalink to this headline"></a></h4>
+<p>Some games which contain MIDI music data have tracks designed specifically for the Roland MT-32. ScummVM can emulate the MT-32 device, however you must provide the original MT-32 ROMs, taken from the MT-32 module, for the emulator to work. These files are:</p>
+<ul class="simple">
+<li><p>MT32_PCM.ROM - IC21 (512KB)</p></li>
+<li><p>MT32_CONTROL.ROM - IC26 (32KB) and IC27 (32KB)</p></li>
+</ul>
+<p>Place these ROMs in the game directory, in your extrapath, or in the directory where your ScummVM executable resides. ScummVM also looks for <code class="docutils literal notranslate"><span class="pre">CM32L_PCM.ROM</span></code> and <code class="docutils literal notranslate"><span class="pre">CM32L_CONTROL.ROM</span></code>—the ROMs from the CM-32L device—and uses these instead of the MT32 ROMs if they are available.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The MT-32 ROMs are copyrighted, and are not provided by ScummVM. These must be taken from your own MT-32 module.</p>
+</div>
+<p>ScummVM uses the MT-32 emulator if it is set as the <strong>Preferred device</strong> or <strong>Music device</strong>, or if it is specified in the MT-32 tab when <strong>Preferred device</strong> or <strong>Music device</strong> is set to <strong>&lt;default&gt;</strong> and ScummVM chooses MT-32 output automatically.</p>
+<p>You don’t need to enable <strong>True Roland MT-32</strong> in the MT-32 tab, ScummVM does this automatically.</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Some games work better with some MT-32 devices than others. As an example, Lure of the Temptress makes use of extra sound effects included with the CM-32L and won’t sound right with an MT-32. Likewise, The Colonel’s Bequest uses some bugs in the early MT-32 modules, which means that later devices will play incorrect sound effects!</p>
+<p><a class="reference external" href="https://en.wikipedia.org/wiki/List_of_MT-32-compatible_computer_games">This Wikipedia article</a> provides a comprehensive list of MT-32 compatible games, including which games work best with which device.</p>
+</div>
+<p>The processor requirements for the MT-32 emulator are quite high; a fast CPU is strongly recommended.</p>
+</section>
+</section>
+<section id="built-in-midi-support">
+<h3>Built-in MIDI support<a class="headerlink" href="#built-in-midi-support" title="Permalink to this headline"></a></h3>
+<p>All MIDI ports show up in the <strong>Preferred device</strong> or <strong>Music device</strong> dropdown selector. If you have selected a MIDI port, you need to specify what type of MIDI device this is with the options in the <a class="reference internal" href="../settings/audio.html#mt32"><span class="std std-ref">MT-32</span></a> tab.</p>
+<ul class="simple">
+<li><p>Enable <strong>True Roland MT-32</strong> to tell ScummVM that the MIDI device is an MT-32 (or fully compatible) device.</p></li>
+<li><p>Enable <strong>Roland GS device</strong> to tell ScummVM to use an MT-32 soundtrack on a GS device. This is not supported by all games.</p></li>
+<li><p>If no options are selected, ScummVM treats the device on the port as a General MIDI device.</p></li>
+</ul>
+<p>If you select an option that does not match the actual device, this might have unintended consequences. For example, if a game only has support for MT-32 and you have a General MIDI device selected as the <strong>Preferred device</strong> or <strong>Music device</strong>, ScummVM will convert the MT-32 MIDI data to GM-compatible MIDI data. While this might work fine for some games, it really depends on how the game has made use of the MT-32.</p>
+<section id="macos-mac-osx">
+<h4>macOS/Mac OSX<a class="headerlink" href="#macos-mac-osx" title="Permalink to this headline"></a></h4>
+<p>Mac has a built-in MIDI synthesizer; Apple DLS software synthesizer. It uses the Mac’s built-in sounds (which are based on Roland GS).</p>
+<p>The <a class="reference external" href="https://support.apple.com/en-nz/guide/audio-midi-setup/ams875bae1e0/mac">Apple Support page</a> has further information about setting up MIDI devices on a Mac.</p>
+</section>
+<section id="windows">
+<h4>Windows<a class="headerlink" href="#windows" title="Permalink to this headline"></a></h4>
+<p>Windows has a generic built-in MIDI synthesizer—GS WaveTable Synth—also based on Roland’s GS sounds.</p>
+<p>For an in-depth look at audio and MIDI device setup on a Windows computer, see this <a class="reference external" href="http://donyaquick.com/midi-on-windows/">very helpful article</a>.</p>
+</section>
+<section id="linux">
+<h4>Linux<a class="headerlink" href="#linux" title="Permalink to this headline"></a></h4>
+<p>MIDI device setup might vary depending on your Linux distro.</p>
+<p>If you do not have a hardware MIDI device, there are two options: FluidSynth and TiMidity. FluidSynth is recommended as TiMidity might have some lag, depending on the system.</p>
+<p>Here are a couple of helpful articles from the Ubuntu community documentation to get you started.</p>
+<p><a class="reference external" href="https://help.ubuntu.com/community/Midi/SoftwareSynthesisHowTo">How to: Software Synthesizers</a></p>
+<p><a class="reference external" href="https://help.ubuntu.com/community/Midi/HardwareSynthesisSetup?action=show&amp;redirect=MidiHardwareSynthesisSetup">How to: Hardware synthesizer soundcard setup</a></p>
+<hr class="docutils" />
+</section>
+</section>
+</section>
+<section id="what-is-adlib">
+<span id="adlib"></span><h2>What is AdLib?<a class="headerlink" href="#what-is-adlib" title="Permalink to this headline"></a></h2>
+<p>AdLib devices do not use MIDI. They instead have a chip that produces sound through FM synthesis. While some games do store their audio data using a MIDI-derived format, this is converted by the game to work with the AdLib chip. ScummVM emulates a few different AdLib configurations, and selects the most appropriate for the game:</p>
+<ul class="simple">
+<li><p>The original AdLib and SoundBlaster card had one OPL2 chip.</p></li>
+<li><p>The SoundBlaster Pro 1 had two OPL2 chips</p></li>
+<li><p>The SoundBlaster Pro 2 and 16 had an OPL3 chip.</p></li>
+</ul>
+<p>The AdLib emulator setting offers MAME, DOSBox and Nuked emulation, with MAME being the least accurate and using the least CPU power, and Nuked being the most accurate and also using the most CPU power - DOSBox is somewhere in between.</p>
+<p>There is also the option to select the OPL2LPT, OPL3LPT and RetroWave OPL3 devices, which are external hardware devices with a real OPL chip, connected through the parallel port (OPLxLPT) or a USB port (RetroWave OPL3) of a computer. To use these devices you must specify some configuration settings in the <a class="reference internal" href="configuration_file.html"><span class="doc">configuration file</span></a>. The keys start with <code class="docutils literal notranslate"><span class="pre">opl2lpt_</span></code> and <code class="docutils literal notranslate"><span class="pre">retrowaveopl3_</span></code>.</p>
+<p>AdLib does not require a SoundFont or ROMs, so for many games it might be the easiest to configure. However, if an MT-32 or GS emulator or device is available, ScummVM will prioritize this over AdLib.</p>
+<section id="mixed-adlib-midi-mode">
+<h3>Mixed AdLib/MIDI mode<a class="headerlink" href="#mixed-adlib-midi-mode" title="Permalink to this headline"></a></h3>
+<p>Some games contain sound effects that are exclusive to the AdLib soundtrack, or the AdLib soundtrack might provide better sound effects. For these games, you can combine MIDI music with AdLib sound effects by using the <a class="reference internal" href="../settings/audio.html#multi"><span class="std std-ref">mixed AdLib/MIDI mode</span></a>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Mixed AdLib/MIDI mode is not supported by all games.</p>
+</div>
+</section>
+</section>
+<section id="digital-sound-effects">
+<h2>Digital Sound effects<a class="headerlink" href="#digital-sound-effects" title="Permalink to this headline"></a></h2>
+<p>Some games have both sampled and synthesized sound effects. ScummVM will usually use the sampled sound effects, even if you select Adlib, MT-32 or GM as your audio device. Some games allow you to choose between sampled and synthesized sound effects by using the <strong>Prefer digital sound effects</strong> option in the Engine tab.</p>
+</section>
+<section id="sample-output-rate">
+<span id="outputrate"></span><h2>Sample output rate<a class="headerlink" href="#sample-output-rate" title="Permalink to this headline"></a></h2>
+<p>The output sample rate tells ScummVM how many sound samples to play per channel per second.</p>
+<p>Most of the sounds were originally sampled at either 22050Hz or 11025Hz, so using a higher sample rate in these cases will not improve the quality of the audio.</p>
+<p>For games that use CD audio, the sounds were probably sampled at 44100Hz, so that is a better sample rate to choose for these games.</p>
+<p>ScummVM generates the samples when using AdLib, FM-Towns, PC Speaker or IBM PCjr emulated sound. 22050Hz will usually be fine for these options, although for Beneath a Steel Sky 44100Hz is recommended.</p>
+<p>ScummVM has to resample all sounds to the selected output frequency. It is recommended to choose an output frequency that is a multiple of the original frequency. Choosing an in-between number might not be supported by your sound card.</p>
+</section>
+<section id="audio-buffer-size">
+<span id="buffer"></span><h2>Audio buffer size<a class="headerlink" href="#audio-buffer-size" title="Permalink to this headline"></a></h2>
+<p>There is no option to control audio buffer size through the GUI, but the default value can be overridden in the the <a class="reference internal" href="configuration_file.html"><span class="doc">configuration file</span></a> with the <em>audio_buffer_size</em> configuration keyword. The default value is calculated based on output sampling frequency to keep audio latency below 45ms.</p>
+<p>Appropriate values are normally between 512 and 8192, but the value must be one of: 256, 512, 1024, 2048, 4096, 8192, 16384, or 32768.</p>
+<p>Smaller values yield faster response time, but can lead to stuttering if your CPU isn’t able to catch up with audio sampling when using the sound emulators. Large buffer sizes might lead to minor audio delays (high latency).</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="configuration_file.html" class="btn btn-neutral float-left" title="Configuration file" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="understand_graphics.html" class="btn btn-neutral float-right" title="Understanding the graphics settings" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2020-2022, CadiH.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Configuration file &mdash; ScummVM Documentation  documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/custom.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/tabs.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/panels-bootstrap.5fd3999ee7762ccc51105388f4a9d115.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/panels-main.c949a650a448cc0ae9fd3441c0e17fb0.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/panels-variables.06eb56fa6e07937060861dad626602ad.css" type="text/css" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" type="text/css" />
+    <link rel="shortcut icon" href="../../_static/scummvm.ico"/>
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/version.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex/" />
+    <link rel="search" title="Search" href="../../search/" />
+    <link rel="next" title="Understanding the audio settings" href="../understand_audio/" />
+    <link rel="prev" title="Command line interface" href="../command_line/" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../../">
+            <img src="../../_static/logo.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search/" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">The basics</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/install_computer/">Installing ScummVM</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/the_launcher/">Understanding the interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/game_files/">Handling game files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/mac_game_files/">Handling Macintosh game files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/add_play_games/">Adding and playing a game</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/save_load_games/">Saving and loading a game</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/keyboard_shortcuts/">Keyboard shortcuts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/how_to_settings/">Changing settings</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/connect_cloud/">Connecting a cloud service</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/LAN/">Using the local web server</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../use_scummvm/taskbar_integration/">Taskbar integration</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Platform guides</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/amigaos_4/">AmigaOS 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/android/">Android</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/atari/">Atari/FreeMiNT</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/ios/">iOS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/morphos/">MorphOS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/nintendo_3ds/">Nintendo 3DS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/nintendo_ds/">Nintendo DS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/nintendo_switch/">Nintendo Switch</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/playstation_3/">PlayStation 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/playstation_portable/">PlayStation Portable</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/playstation_vita/">PlayStation Vita</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/risc_os/">RISC OS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other_platforms/sega_dreamcast/">Sega Dreamcast</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">The settings</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/game/">Game</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/engine/">Engine</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/backend/">Backend</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/graphics/">Graphics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/control/">Control</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/keymaps/">Keymaps</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/audio/">Audio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/paths/">Paths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/misc/">Miscellaneous</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/cloud/">Cloud</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/lan/">LAN</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../settings/accessibility/">Accessibility</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Advanced topics</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../command_line/">Command line interface</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Configuration file</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#location">Location</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#using-the-configuration-file">Using the configuration file</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#example-of-a-configuration-file">Example of a configuration file</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#configuration-keys">Configuration keys</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../understand_audio/">Understanding the audio settings</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../understand_graphics/">Understanding the graphics settings</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../understand_search_box/">Understanding the search box</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Help</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../help/report_bugs/">Report a bug</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/contact/">Contact us</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/faq/">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/credits/">Credits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../help/release/">Release notes</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../">ScummVM Documentation</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../" class="icon icon-home"></a> &raquo;</li>
+      <li>Configuration file</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/advanced_topics/configuration_file.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="configuration-file">
+<h1>Configuration file<a class="headerlink" href="#configuration-file" title="Permalink to this headline"></a></h1>
+<p>The configuration file provides a way to edit both global and game-specific settings. It is a text file containing configuration keys and parameters.</p>
+<p>Settings are also accessible directly from the Launcher. See <a class="reference internal" href="../../use_scummvm/how_to_settings/"><span class="doc">Changing settings</span></a>.</p>
+<section id="location">
+<h2>Location<a class="headerlink" href="#location" title="Permalink to this headline"></a></h2>
+<p>The configuration file saves to different default locations, depending on the platform. The configuration file path is also displayed on the <a class="reference internal" href="../../settings/paths/"><span class="doc">Paths</span></a> tab.</p>
+<div class="tabbed-set docutils">
+<input checked="checked" id="fa140362-0f39-428d-9d04-340d329885ab" name="6b71e0de-bba2-4693-8ac9-803a6f10085a" type="radio">
+</input><label class="tabbed-label" for="fa140362-0f39-428d-9d04-340d329885ab">
+Windows</label><div class="tabbed-content docutils">
+<div class="sphinx-bs container pb-4 docutils">
+<div class="row docutils">
+<div class="d-flex col-lg-12 mb-2 docutils">
+<div class="card w-100 shadow docutils">
+<div class="card-body docutils">
+<p class="card-text"><code class="docutils literal notranslate"><span class="pre">%APPDATA%\ScummVM\scummvm.ini</span></code></p>
+<p class="card-text">For Windows 95/98/ME, the file is at <code class="docutils literal notranslate"><span class="pre">C:\WINDOWS\scummvm.ini</span></code></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<input id="828b1d50-64d7-4a96-978c-d70d92806163" name="6b71e0de-bba2-4693-8ac9-803a6f10085a" type="radio">
+</input><label class="tabbed-label" for="828b1d50-64d7-4a96-978c-d70d92806163">
+macOS</label><div class="tabbed-content docutils">
+<div class="sphinx-bs container pb-4 docutils">
+<div class="row docutils">
+<div class="d-flex col-lg-12 mb-2 docutils">
+<div class="card w-100 shadow docutils">
+<div class="card-body docutils">
+<p class="card-text"><code class="docutils literal notranslate"><span class="pre">~/Library/Preferences/ScummVM</span> <span class="pre">Preferences</span></code></p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p class="card-text">If an earlier version of ScummVM was installed on your system, the configuration file remains in the previous default location of <code class="docutils literal notranslate"><span class="pre">~/.scummvmrc</span></code>.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p class="card-text">To see the Library folder, press <kbd class="kbd docutils literal notranslate">Option</kbd> when clicking <strong>Go</strong> in the Finder menu.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<input id="7b493265-89dd-4444-a829-db3592f03b89" name="6b71e0de-bba2-4693-8ac9-803a6f10085a" type="radio">
+</input><label class="tabbed-label" for="7b493265-89dd-4444-a829-db3592f03b89">
+Linux</label><div class="tabbed-content docutils">
+<div class="sphinx-bs container pb-4 docutils">
+<div class="row docutils">
+<div class="d-flex col-lg-12 mb-2 docutils">
+<div class="card w-100 shadow docutils">
+<div class="card-body docutils">
+<p class="card-text">ScummVM follows the XDG Base Directory Specification, so by default the configuration file is found at <code class="docutils literal notranslate"><span class="pre">~/.config/scummvm/scummvm.ini</span></code>, but its location might vary depending on the value of the <code class="docutils literal notranslate"><span class="pre">XDG_CONFIG_HOME</span></code> environment variable.</p>
+<p class="card-text">If ScummVM was installed using Snap, the configuration file is found at <code class="docutils literal notranslate"><span class="pre">~/snap/scummvm/current/.config/scummvm/scummvm.ini</span></code></p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p class="card-text"><code class="docutils literal notranslate"><span class="pre">.config</span></code> is a hidden directory. To view it use <code class="docutils literal notranslate"><span class="pre">ls</span> <span class="pre">-a</span></code> on the command line.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="using-the-configuration-file">
+<h2>Using the configuration file<a class="headerlink" href="#using-the-configuration-file" title="Permalink to this headline"></a></h2>
+<p>Global settings are listed under the <code class="docutils literal notranslate"><span class="pre">[scummvm]</span></code> heading. Global <a class="reference internal" href="../../settings/keymaps/"><span class="doc">keymaps settings</span></a> are listed under the <code class="docutils literal notranslate"><span class="pre">[keymapper]</span></code> heading. Game-specific settings, including keymaps, are listed under the heading for that game, for example <code class="docutils literal notranslate"><span class="pre">[queen]</span></code> for Flight of the Amazon Queen. Use the configuration keys to change settings.</p>
+<section id="example-of-a-configuration-file">
+<h3>Example of a configuration file<a class="headerlink" href="#example-of-a-configuration-file" title="Permalink to this headline"></a></h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="n">scummvm</span><span class="p">]</span>
+<span class="n">gfx_mode</span><span class="o">=</span><span class="n">supereagle</span>
+<span class="n">fullscreen</span><span class="o">=</span><span class="n">true</span>
+<span class="n">savepath</span><span class="o">=</span><span class="n">C</span><span class="p">:</span>\<span class="n">saves</span>\
+
+<span class="p">[</span><span class="n">sky</span><span class="p">]</span>
+<span class="n">path</span><span class="o">=</span><span class="n">C</span><span class="p">:</span>\<span class="n">games</span>\<span class="n">SteelSky</span>\
+
+<span class="p">[</span><span class="n">germansky</span><span class="p">]</span>
+<span class="n">gameid</span><span class="o">=</span><span class="n">sky</span>
+<span class="n">language</span><span class="o">=</span><span class="n">de</span>
+<span class="n">path</span><span class="o">=</span><span class="n">C</span><span class="p">:</span>\<span class="n">games</span>\<span class="n">SteelSky</span>\
+<span class="n">description</span><span class="o">=</span><span class="n">Beneath</span> <span class="n">a</span> <span class="n">Steel</span> <span class="n">Sky</span> <span class="n">w</span><span class="o">/</span> <span class="n">German</span> <span class="n">subtitles</span>
+
+<span class="p">[</span><span class="n">germandott</span><span class="p">]</span>
+<span class="n">gameid</span><span class="o">=</span><span class="n">tentacle</span>
+<span class="n">path</span><span class="o">=</span><span class="n">C</span><span class="p">:</span>\<span class="n">german</span>\<span class="n">tentacle</span>\
+<span class="n">description</span><span class="o">=</span><span class="n">German</span> <span class="n">version</span> <span class="n">of</span> <span class="n">DOTT</span>
+
+<span class="p">[</span><span class="n">tentacle</span><span class="p">]</span>
+<span class="n">path</span><span class="o">=</span><span class="n">C</span><span class="p">:</span>\<span class="n">tentacle</span>\
+<span class="n">subtitles</span><span class="o">=</span><span class="n">true</span>
+<span class="n">music_volume</span><span class="o">=</span><span class="mi">40</span>
+<span class="n">sfx_volume</span><span class="o">=</span><span class="mi">255</span>
+
+<span class="p">[</span><span class="n">loomcd</span><span class="p">]</span>
+<span class="n">cdrom</span><span class="o">=</span><span class="mi">1</span>
+<span class="n">path</span><span class="o">=</span><span class="n">C</span><span class="p">:</span>\<span class="n">loom</span>\
+<span class="n">talkspeed</span><span class="o">=</span><span class="mi">5</span>
+<span class="n">savepath</span><span class="o">=</span><span class="n">C</span><span class="p">:</span>\<span class="n">loom</span>\<span class="n">saves</span>\
+
+<span class="p">[</span><span class="n">monkey2</span><span class="p">]</span>
+<span class="n">path</span><span class="o">=</span><span class="n">C</span><span class="p">:</span>\<span class="n">amiga_mi2</span>\
+<span class="n">music_driver</span><span class="o">=</span><span class="n">windows</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="configuration-keys">
+<span id="id1"></span><h2>Configuration keys<a class="headerlink" href="#configuration-keys" title="Permalink to this headline"></a></h2>
+<p>There are many recognized configuration keys. In the table below, each key is either linked to an explanatory description in the Settings pages, or has further information in the <strong>Decription/Options</strong> column.</p>
+<table class="config docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Key</p></th>
+<th class="head"><p>Type</p></th>
+<th class="head"><p>Default</p></th>
+<th class="head"><p>Description/Options</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>alsa_port</p></td>
+<td><p>integer</p></td>
+<td></td>
+<td><p>Specifies which ALSA port ScummVM uses when using the ALSA music driver (Linux).</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#altintro"><span class="std std-ref">alt_intro</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#altamiga"><span class="std std-ref">altamigapalette</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/graphics/#antialiasing"><span class="std std-ref">antialiasing</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>0</p></td>
+<td><p>0, 2, 4, 8</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#gs"><span class="std std-ref">apple2gs_speedmenu</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/graphics/#ratio"><span class="std std-ref">aspect_ratio</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../understand_audio/#buffer"><span class="std std-ref">audio_buffer_size</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>Calculated based on output sampling frequency to keep audio latency below 45ms.</p></td>
+<td><p>Overrides the size of the audio buffer. Allowed values:</p>
+<ul class="simple">
+<li><p>256</p></li>
+<li><p>512</p></li>
+<li><p>1024</p></li>
+<li><p>2048</p></li>
+<li><p>4096</p></li>
+<li><p>8192</p></li>
+<li><p>16384</p></li>
+<li><p>32768</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/misc/#autosave"><span class="std std-ref">autosave_period</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>300</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>auto_savenames</p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td><p>Automatically generates names for saved games</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#bilinear"><span class="std std-ref">bilinear_filtering</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference external" href="https://wiki.scummvm.org/index.php/Boot_Params">boot_param</a></p></td>
+<td><p>integer</p></td>
+<td><p>none</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#bright"><span class="std std-ref">bright_palette</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>cdrom</p></td>
+<td><p>integer</p></td>
+<td><p>0</p></td>
+<td><p>Sets which CD drive to play CD audio from (as a numeric index). If a negative number is set, ScummVM does not access the CD drive.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#color"><span class="std std-ref">color</span></a></p></td>
+<td><p>boolean</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#cmd"><span class="std std-ref">commandpromptwindow</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/misc/#guiconfirm"><span class="std std-ref">confirm_exit</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>console</p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td><p>Enables the console window for Win32/Symbian32.</p></td>
+</tr>
+<tr class="row-odd"><td><p>controller_map_db</p></td>
+<td><p>string</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">gamecontrollerdb.txt</span></code> is loaded from the specified extrapath</p></td>
+<td><p>Specifies the custom controller mapping file to load to complete the default database (SDL backend only).</p></td>
+</tr>
+<tr class="row-even"><td><p>copy_protection</p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td><p>Enables copy protection</p></td>
+</tr>
+<tr class="row-odd"><td><p>demo_mode</p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td><p>Starts demo mode of Maniac Mansion or the 7th Guest</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/game/#description"><span class="std std-ref">description</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>desired_screen_aspect_ratio</p></td>
+<td><p>string</p></td>
+<td><p>auto</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>dimuse_tempo</p></td>
+<td><p>integer</p></td>
+<td><p>10</p></td>
+<td><p>Sets internal Digital iMuse tempo per second; 0 - 100</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#dither"><span class="std std-ref">disable_dithering</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#stamina"><span class="std std-ref">disable_stamina_drain</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#durable"><span class="std std-ref">DurableArmor</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#easy"><span class="std std-ref">EasyMouse</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#blackline"><span class="std std-ref">enable_black_lined_video</span></a></p></td>
+<td></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#censor"><span class="std std-ref">enable_censoring</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#blind"><span class="std std-ref">enable_color_blind</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#gore"><span class="std std-ref">enable_gore</span></a></p></td>
+<td><p>boolean</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#gs"><span class="std std-ref">enable_gs</span></a></p></td>
+<td><p>boolean</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#hires"><span class="std std-ref">enable_high_resolution_graphics</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#hq"><span class="std std-ref">enable_hq_video</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#larry"><span class="std std-ref">enable_larryscale</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../other_platforms/risc_os/#reporter"><span class="std std-ref">enable_reporter</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td><p>RISC OS only.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#upscale"><span class="std std-ref">enable_video_upscale</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/accessibility/#ttsenabled"><span class="std std-ref">enable_tts</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>enable_unsupported_game_warning</p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td><p>Shows a warning when adding a game that is unsupported.</p></td>
+</tr>
+<tr class="row-odd"><td><p>extra</p></td>
+<td><p>string</p></td>
+<td></td>
+<td><p>Shows additional information about a game, such as version</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/paths/#extra"><span class="std std-ref">extrapath</span></a></p></td>
+<td><p>string</p></td>
+<td><p>None</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../use_scummvm/taskbar_integration/#iconspath"><span class="std std-ref">iconspath</span></a></p></td>
+<td><p>string</p></td>
+<td><p>None</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#fade"><span class="std std-ref">fade_style</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/graphics/#filtering"><span class="std std-ref">filtering</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#floating"><span class="std std-ref">floating_cursors</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#chact"><span class="std std-ref">fluidsynth_chorus_activate</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#chdepth"><span class="std std-ref">fluidsynth_chorus_depth</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>80</p></td>
+<td><ul class="simple">
+<li><p>0 - 210</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#chlevel"><span class="std std-ref">fluidsynth_chorus_level</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>100</p></td>
+<td><ul class="simple">
+<li><p>0 - 100</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#chnr"><span class="std std-ref">fluidsynth_chorus_nr</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>3</p></td>
+<td><ul class="simple">
+<li><p>0 - 99</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#chspeed"><span class="std std-ref">fluidsynth_chorus_speed</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>30</p></td>
+<td><ul class="simple">
+<li><p>10 - 500</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#chwave"><span class="std std-ref">fluidsynth_chorus_waveform</span></a></p></td>
+<td><p>string</p></td>
+<td><p>Sine</p></td>
+<td><ul class="simple">
+<li><p>sine</p></li>
+<li><p>triangle</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#interp"><span class="std std-ref">fluidsynth_misc_interpolation</span></a></p></td>
+<td><p>string</p></td>
+<td><p>4th</p></td>
+<td><ul class="simple">
+<li><p>none</p></li>
+<li><p>4th</p></li>
+<li><p>7th</p></li>
+<li><p>linear.</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#revact"><span class="std std-ref">fluidsynth_reverb_activate</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#revdamp"><span class="std std-ref">fluidsynth_reverb_damping</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>0</p></td>
+<td><ul class="simple">
+<li><p>0 - 1</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#revlevel"><span class="std std-ref">fluidsynth_reverb_level</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>90</p></td>
+<td><ul class="simple">
+<li><p>0 - 100</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#revroom"><span class="std std-ref">fluidsynth_reverb_roomsize</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>20</p></td>
+<td><ul class="simple">
+<li><p>0 - 100</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#revwidth"><span class="std std-ref">fluidsynth_reverb_width</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>1</p></td>
+<td><ul class="simple">
+<li><p>0 - 100</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#fpsfl"><span class="std std-ref">frames_per_secondfl</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../other_platforms/playstation_vita/#frontpanel"><span class="std std-ref">frontpanel_touchpad_mode</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/graphics/#fullscreen"><span class="std std-ref">fullscreen</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>gameid</p></td>
+<td><p>string</p></td>
+<td></td>
+<td><p>Short name of the game. For internal use only, do not edit.</p></td>
+</tr>
+<tr class="row-odd"><td><p>gamepath</p></td>
+<td><p>string</p></td>
+<td></td>
+<td><p>Specifies the path to the game</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/graphics/#gfxmode"><span class="std std-ref">gfx_mode</span></a></p></td>
+<td><p>string</p></td>
+<td><p>normal (1x)</p></td>
+<td><ul class="simple">
+<li><p>1x</p></li>
+<li><p>2x</p></li>
+<li><p>3x</p></li>
+<li><p>2xsai</p></li>
+<li><p>super2xsai</p></li>
+<li><p>supereagle</p></li>
+<li><p>advmame2x</p></li>
+<li><p>advmame3x</p></li>
+<li><p>hq2x</p></li>
+<li><p>hq3x</p></li>
+<li><p>tv2x</p></li>
+<li><p>dot-matrix</p></li>
+<li><p>opengl</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#gm"><span class="std std-ref">gm_device</span></a></p></td>
+<td><p>string</p></td>
+<td><p>null</p></td>
+<td><ul class="simple">
+<li><p>auto</p></li>
+<li><p>alsa</p></li>
+<li><p>seq</p></li>
+<li><p>sndio</p></li>
+<li><p>fluidsynth</p></li>
+<li><p>timidity</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#gdither"><span class="std std-ref">GraphicsDithering</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/misc/#guibrowser"><span class="std std-ref">gui_browser_native</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>gui_browser_show_hidden</p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td><p>Shows hidden files/folders in the ScummVM file browser.</p></td>
+</tr>
+<tr class="row-odd"><td><p>gui_list_max_scan_entries</p></td>
+<td><p>integer</p></td>
+<td><p>-1</p></td>
+<td><p>Specifies the threshold for scanning directories in the Launcher. If the number of game entires exceeds the specified number, then scanning is skipped.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/misc/#guireturn"><span class="std std-ref">gui_return_to_launcher_at_exit</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>gui_saveload_chooser</p></td>
+<td><p>string</p></td>
+<td><p>grid</p></td>
+<td><ul class="simple">
+<li><p>list</p></li>
+<li><p>grid</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p>gui_saveload_last_pos</p></td>
+<td><p>string</p></td>
+<td><p>0</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/misc/#guilanguage"><span class="std std-ref">gui_use_game_language</span></a></p></td>
+<td><p>boolean</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#helium"><span class="std std-ref">helium_mode</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#help"><span class="std std-ref">help_style</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#herc"><span class="std std-ref">herculesfont</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#hp"><span class="std std-ref">hpbargraphs</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#hyper"><span class="std std-ref">hypercheat</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../use_scummvm/taskbar_integration/#iconspath"><span class="std std-ref">iconspath</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#improved"><span class="std std-ref">improved</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#objanimated"><span class="std std-ref">InvObjectsAnimated</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/control/#deadzone"><span class="std std-ref">joystick_deadzone</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>3</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>joystick_num</p></td>
+<td><p>integer</p></td>
+<td><p>0</p></td>
+<td><p>Enables joystick input and selects which joystick to use. The default is the first joystick.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/control/#mousespeed"><span class="std std-ref">kbdmouse_speed</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>10</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#down"><span class="std std-ref">keymap_engine-default_DOWN</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_DOWN</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#lclk"><span class="std std-ref">keymap_engine-default_LCLK</span></a></p></td>
+<td><p>string</p></td>
+<td><p>MOUSE_LEFT JOY_A</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#left"><span class="std std-ref">keymap_engine-default_LEFT</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_LEFT</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#mclk"><span class="std std-ref">keymap_engine-default_MCLK</span></a></p></td>
+<td><p>string</p></td>
+<td><p>MOUSE_MIDDLE</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#menu"><span class="std std-ref">keymap_engine-default_MENU</span></a></p></td>
+<td><p>string</p></td>
+<td><p>F5 JOY_LEFT_SHOULDER</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#pause"><span class="std std-ref">keymap_engine-default_PAUSE</span></a></p></td>
+<td><p>string</p></td>
+<td><p>SPACE</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#pind"><span class="std std-ref">keymap_engine-default_PIND</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#rclk"><span class="std std-ref">keymap_engine-default_RCLK</span></a></p></td>
+<td><p>string</p></td>
+<td><p>MOUSE_RIGHT JOY_B</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#return"><span class="std std-ref">keymap_engine-default_RETURN</span></a></p></td>
+<td><p>string</p></td>
+<td><p>RETURN</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#right"><span class="std std-ref">keymap_engine-default_RIGHT</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_RIGHT</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#skip"><span class="std std-ref">keymap_engine-default_SKIP</span></a></p></td>
+<td><p>string</p></td>
+<td><p>ESCAPE JOY</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#skli"><span class="std std-ref">keymap_engine-default_SKLI</span></a></p></td>
+<td><p>string</p></td>
+<td><p>PERIOD JOY_X</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#up"><span class="std std-ref">keymap_engine-default_UP</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_UP</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#debug"><span class="std std-ref">keymap_global_DEBUGGER</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+d</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#gmm"><span class="std std-ref">keymap_global_MENU</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+F5 JOY_START</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#mute"><span class="std std-ref">keymap_global_MUTE</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+u</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#globalquit"><span class="std std-ref">keymap_global_QUIT</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+q</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#vmousedown"><span class="std std-ref">keymap_global_VMOUSEDOWN</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_LEFT_STICK_Y+</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#vmouseleft"><span class="std std-ref">keymap_global_VMOUSELEFT</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_LEFT_STICK_X-</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#vmouseright"><span class="std std-ref">keymap_global_VMOUSERIGHT</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_LEFT_STICK_X+</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#vmouseslow"><span class="std std-ref">keymap_global_VMOUSESLOW</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_RIGHT_SHOULDER</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#vmouseup"><span class="std std-ref">keymap_global_VMOUSEUP</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_LEFT_STICK_Y-</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#close"><span class="std std-ref">keymap_gui_CLOS</span></a></p></td>
+<td><p>string</p></td>
+<td><p>ESCAPE JOY_Y</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#guidown"><span class="std std-ref">keymap_gui_DOWN</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_DOWN</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#interact"><span class="std std-ref">keymap_gui_INTRCT</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_A</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#guileft"><span class="std std-ref">keymap_gui_LEFT</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#guiright"><span class="std std-ref">keymap_gui_RIGHT</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_RIGHT</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#guiup"><span class="std std-ref">keymap_gui_UP</span></a></p></td>
+<td><p>string</p></td>
+<td><p>JOY_UP</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#aspt"><span class="std std-ref">keymap_sdl-graphics_ASPT</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+a</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#capt"><span class="std std-ref">keymap_sdl-graphics_CAPT</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+m</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#filt"><span class="std std-ref">keymap_sdl-graphics_FILT</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+f</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#flt1"><span class="std std-ref">keymap_sdl-graphics_FLT1</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+1</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#flt2"><span class="std std-ref">keymap_sdl-graphics_FLT2</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+2</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#flt3"><span class="std std-ref">keymap_sdl-graphics_FLT3</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+3</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#flt4"><span class="std std-ref">keymap_sdl-graphics_FLT4</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+4</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#flt5"><span class="std std-ref">keymap_sdl-graphics_FLT5</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+5</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#flt6"><span class="std std-ref">keymap_sdl-graphics_FLT6</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+6</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#flt7"><span class="std std-ref">keymap_sdl-graphics_FLT7</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+7</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#flt8"><span class="std std-ref">keymap_sdl-graphics_FLT8</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+8</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#fuls"><span class="std std-ref">keymap_sdl-graphics_FULS</span></a></p></td>
+<td><p>string</p></td>
+<td><p>A+RETURN</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#scl"><span class="std std-ref">keymap_sdl-graphics_SCL-</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+MINUS</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#scl"><span class="std std-ref">keymap_sdl-graphics_SCL+</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+PLUS</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/keymaps/#scrs"><span class="std std-ref">keymap_sdl-graphics_SCRS</span></a></p></td>
+<td><p>string</p></td>
+<td><p>A+s</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#stch"><span class="std std-ref">keymap_sdl-graphics_STCH</span></a></p></td>
+<td><p>string</p></td>
+<td><p>C+A+s</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/game/#lang"><span class="std std-ref">language</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/lan/#serverport"><span class="std std-ref">local_server_port</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>12345</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#gain"><span class="std std-ref">midi_gain</span></a></p></td>
+<td><p>integer</p></td>
+<td></td>
+<td><ul class="simple">
+<li><p>0 - 1000</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#classic"><span class="std std-ref">mm_nes_classic_palette</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#mono"><span class="std std-ref">monotext</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#btswap"><span class="std std-ref">mousebtswap</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#support"><span class="std std-ref">mousesupport</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#mt32"><span class="std std-ref">mt32_device</span></a></p></td>
+<td><p>string</p></td>
+<td><p>auto</p></td>
+<td><ul class="simple">
+<li><p>auto</p></li>
+<li><p>alsa</p></li>
+<li><p>seq</p></li>
+<li><p>fluidsynth</p></li>
+<li><p>mt32</p></li>
+<li><p>timidity</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#multi"><span class="std std-ref">multi_midi</span></a></p></td>
+<td><p>boolean</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#device"><span class="std std-ref">music_driver [scummvm]</span></a></p></td>
+<td><p>string</p></td>
+<td><p>auto</p></td>
+<td><ul class="simple">
+<li><p>null</p></li>
+<li><p>auto</p></li>
+<li><p>seq (Unix)</p></li>
+<li><p>sndio (Unix)</p></li>
+<li><p>alsa (Unix)</p></li>
+<li><p>CAMD (Amiga)</p></li>
+<li><p>core (Mac)</p></li>
+<li><p>coremidi (Mac - hardware)</p></li>
+<li><p>windows (Windows)</p></li>
+<li><p>fluidsynth</p></li>
+<li><p>mt32</p></li>
+<li><p>adlib</p></li>
+<li><p>pcspk</p></li>
+<li><p>pcjr</p></li>
+<li><p>cms</p></li>
+<li><p>timidity</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p>music_driver [game]</p></td>
+<td><p>string</p></td>
+<td><p>auto</p></td>
+<td><p>The same options as <code class="docutils literal notranslate"><span class="pre">music_driver</span> <span class="pre">in</span> <span class="pre">[scummvm]</span></code> plus:</p>
+<ul class="simple">
+<li><p>towns</p></li>
+<li><p>C64</p></li>
+<li><p>pc98</p></li>
+<li><p>segacd</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p>music_mute</p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td><p>Mutes the game music.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#music"><span class="std std-ref">music_volume</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>192</p></td>
+<td><ul class="simple">
+<li><p>0-256</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/keymaps/#mute"><span class="std std-ref">mute</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#fb01"><span class="std std-ref">native_fb01</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#nativemt32"><span class="std std-ref">native_mt32</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#naughty"><span class="std std-ref">NaughtyMode</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#nodelay"><span class="std std-ref">nodelaymillisfl</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#ntsc"><span class="std std-ref">ntsc</span></a></p></td>
+<td><p>boolean</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#labels"><span class="std std-ref">object_labels</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>opl2lpt_parport</p></td>
+<td></td>
+<td><p>null</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#opl"><span class="std std-ref">opl_driver</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td><ul class="simple">
+<li><p>auto</p></li>
+<li><p>mame</p></li>
+<li><p>db</p></li>
+<li><p>nuked</p></li>
+<li><p>alsa</p></li>
+<li><p>op2lpt</p></li>
+<li><p>op3lpt</p></li>
+<li><p>rwopl3</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#osl"><span class="std std-ref">originalsaveload</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../understand_audio/#outputrate"><span class="std std-ref">output_rate</span></a></p></td>
+<td><p>integer</p></td>
+<td></td>
+<td><p>Sensible values are:</p>
+<ul class="simple">
+<li><p>11025</p></li>
+<li><p>22050</p></li>
+<li><p>44100</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/game/#platform"><span class="std std-ref">platform</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#portraits"><span class="std std-ref">portaits_on</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#dsfx"><span class="std std-ref">prefer_digitalsfx</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/graphics/#renderer"><span class="std std-ref">renderer</span></a></p></td>
+<td><p>string</p></td>
+<td><p>default</p></td>
+<td><ul class="simple">
+<li><p>opengl</p></li>
+<li><p>opengl_shaders</p></li>
+<li><p>software</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/graphics/#render"><span class="std std-ref">render_mode</span></a></p></td>
+<td><p>string</p></td>
+<td><p>default</p></td>
+<td><ul class="simple">
+<li><p>hercGreen</p></li>
+<li><p>hercAmber</p></li>
+<li><p>cga</p></li>
+<li><p>ega</p></li>
+<li><p>vga</p></li>
+<li><p>amiga</p></li>
+<li><p>fmtowns</p></li>
+<li><p>pc9821</p></li>
+<li><p>pc9801</p></li>
+<li><p>2gs</p></li>
+<li><p>atari</p></li>
+<li><p>macintosh</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../understand_audio/#adlib"><span class="std std-ref">retrowaveopl3_bus</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td><p>Specifies how the RetroWave OPL3 is connected:</p>
+<ul class="simple">
+<li><p>serial (connected to a USB port using a PotatoPi)</p></li>
+<li><p>spi (connected as a HAT using SPI)</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../understand_audio/#adlib"><span class="std std-ref">retrowaveopl3_disable_buffer</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../understand_audio/#adlib"><span class="std std-ref">retrowaveopl3_port</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td><p>Specifies the serial port that the RetroWave OPL3 is connected to.
+For example:</p>
+<ul class="simple">
+<li><p>COM3</p></li>
+<li><p>ttyACM2</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../understand_audio/#adlib"><span class="std std-ref">retrowaveopl3_spi_cs</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td><p>Specifies the GPIO chip and line that the RetroWave OPL3 is connected to. Use the format &lt;chip&gt;,&lt;line&gt;.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/lan/#rootpath"><span class="std std-ref">rootpath</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/paths/#savepath"><span class="std std-ref">savepath</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>save_slot</p></td>
+<td><p>integer</p></td>
+<td><p>autosave</p></td>
+<td><p>Specifies the saved game slot to load</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#scale"><span class="std std-ref">scalemakingofvideos</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#scan"><span class="std std-ref">scanlines</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>screenshotpath</p></td>
+<td><p>string</p></td>
+<td><p>See <a class="reference internal" href="#screenshotpath"><span class="std std-ref">screenshotpath</span></a></p></td>
+<td><p>Specifies where screenshots are saved</p></td>
+</tr>
+<tr class="row-even"><td><p>sfx_mute</p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td><p>Mutes the game sound effects.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#sfx"><span class="std std-ref">sfx_volume</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>192</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#shorty"><span class="std std-ref">shorty</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#fps"><span class="std std-ref">show_fps</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#cost"><span class="std std-ref">ShowItemCosts</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#silver"><span class="std std-ref">silver_cursors</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#sitcom"><span class="std std-ref">sitcom</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#skipsupport"><span class="std std-ref">skip_support</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#skiphall"><span class="std std-ref">skiphallofrecordsscenes</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#smooth"><span class="std std-ref">smooth_scrolling</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#speechmute"><span class="std std-ref">speech_mute</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#speechvol"><span class="std std-ref">speech_volume</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>192</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/graphics/#stretchmode"><span class="std std-ref">stretch_mode</span></a></p></td>
+<td><p>string</p></td>
+<td></td>
+<td><ul class="simple">
+<li><p>center</p></li>
+<li><p>pixel-perfect</p></li>
+<li><p>fit</p></li>
+<li><p>stretch</p></li>
+<li><p>fit_force_aspect</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#studio"><span class="std std-ref">studio_audience</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/audio/#speechmute"><span class="std std-ref">subtitles</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/audio/#talkspeed"><span class="std std-ref">talkspeed</span></a></p></td>
+<td><p>integer</p></td>
+<td><p>60</p></td>
+<td><ul class="simple">
+<li><p>0 - 255</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-even"><td><p>tempo</p></td>
+<td><p>integer</p></td>
+<td><p>100</p></td>
+<td><p>Sets the music tempo, in percent, for SCUMM games.</p>
+<ul class="simple">
+<li><p>50-200</p></li>
+</ul>
+</td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#windowanimated"><span class="std std-ref">TextWindowAnimated</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/paths/#themepath"><span class="std std-ref">themepath</span></a></p></td>
+<td><p>string</p></td>
+<td><p>none</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#transparentwindows"><span class="std std-ref">transparent_windows</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#transparentdialog"><span class="std std-ref">transparentdialogboxes</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/accessibility/#ttsenabled"><span class="std std-ref">tts_enabled</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#ttsnarrator"><span class="std std-ref">tts_narrator</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>use_cdaudio</p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td><p>If true, ScummVM uses audio from the game CD.</p></td>
+</tr>
+<tr class="row-even"><td><p>versioninfo</p></td>
+<td><p>string</p></td>
+<td></td>
+<td><p>Shows the ScummVM version that created the configuration file.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/graphics/#vsync"><span class="std std-ref">vsync</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../../settings/engine/#style"><span class="std std-ref">window_style</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>true</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../../settings/engine/#wincursors"><span class="std std-ref">windows_cursors</span></a></p></td>
+<td><p>boolean</p></td>
+<td><p>false</p></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<dl id="screenshotpath">
+<dt>Screenshot path</dt><dd><p>The default location for the screenshotpath depends on your system.</p>
+<div class="tabbed-set docutils">
+<input checked="checked" id="7e184bba-fef2-43ad-bf47-341badec2e8e" name="0d34fb62-65b6-4586-a6a5-139ebb2aba12" type="radio">
+</input><label class="tabbed-label" for="7e184bba-fef2-43ad-bf47-341badec2e8e">
+Windows</label><div class="tabbed-content docutils">
+<div class="sphinx-bs container pb-4 docutils">
+<div class="row docutils">
+<div class="d-flex col-lg-12 mb-2 docutils">
+<div class="card w-100 shadow docutils">
+<div class="card-body docutils">
+<p class="card-text">In <code class="docutils literal notranslate"><span class="pre">Users\username\My</span> <span class="pre">Pictures\ScummVM</span> <span class="pre">Screenshots</span></code></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<input id="b08b0b25-cd05-4539-bd68-df2ef3932e3a" name="0d34fb62-65b6-4586-a6a5-139ebb2aba12" type="radio">
+</input><label class="tabbed-label" for="b08b0b25-cd05-4539-bd68-df2ef3932e3a">
+macOS</label><div class="tabbed-content docutils">
+<div class="sphinx-bs container pb-4 docutils">
+<div class="row docutils">
+<div class="d-flex col-lg-12 mb-2 docutils">
+<div class="card w-100 shadow docutils">
+<div class="card-body docutils">
+<p class="card-text">On the Desktop.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<input id="7d6c8d43-9af8-4686-8fc6-348e89497ef4" name="0d34fb62-65b6-4586-a6a5-139ebb2aba12" type="radio">
+</input><label class="tabbed-label" for="7d6c8d43-9af8-4686-8fc6-348e89497ef4">
+Linux</label><div class="tabbed-content docutils">
+<div class="sphinx-bs container pb-4 docutils">
+<div class="row docutils">
+<div class="d-flex col-lg-12 mb-2 docutils">
+<div class="card w-100 shadow docutils">
+<div class="card-body docutils">
+<p class="card-text">In the XDG Pictures user directory, for example <code class="docutils literal notranslate"><span class="pre">~/Pictures/ScummVM</span> <span class="pre">Screenshots</span></code></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<input id="070860c4-3fbc-4070-9b1c-38558642e261" name="0d34fb62-65b6-4586-a6a5-139ebb2aba12" type="radio">
+</input><label class="tabbed-label" for="070860c4-3fbc-4070-9b1c-38558642e261">
+Any other OS</label><div class="tabbed-content docutils">
+<div class="sphinx-bs container pb-4 docutils">
+<div class="row docutils">
+<div class="d-flex col-lg-12 mb-2 docutils">
+<div class="card w-100 shadow docutils">
+<div class="card-body docutils">
+<p class="card-text">In the current directory.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</dd>
+</dl>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../command_line/" class="btn btn-neutral float-left" title="Command line interface" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../understand_audio/" class="btn btn-neutral float-right" title="Understanding the audio settings" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2020-2022, CadiH.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
