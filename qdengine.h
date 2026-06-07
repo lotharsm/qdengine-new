@@ -1,3 +1,5 @@
+// bar
+
 /* ScummVM - Graphic Adventure Engine
  *
  * ScummVM is the legal property of its developers, whose names
